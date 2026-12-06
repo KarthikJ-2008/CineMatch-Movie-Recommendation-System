@@ -1,7 +1,7 @@
 <div align="center">
 
 ## 🎬 CineMatch
-### Content-Based Movie Recommendation System
+### 🍿 Content-Based Movie Recommendation System
 
 Discover movies you'll love. Search for a title you enjoy and get five similar recommendations, complete with posters, genres, release years, and overviews.
 
@@ -104,7 +104,7 @@ CineMatch is trained on the **[TMDB 5000 Movie Dataset](https://www.kaggle.com/d
 | Total movies | Approximately 4,800 |
 | Dataset source | The Movie Database (TMDB) |
 
-### Search Limitations
+### ⚠️ Search Limitations
 
 - You can search for movies released between **1916 and 2017**, provided they exist in the dataset.
 - Movies released after 2017 (2018 to 2026) are **not included**, because the model has not been trained on them.
@@ -160,7 +160,7 @@ The processed movie data and recommendation results are saved with Joblib as `.p
 
 The Flask application loads these files to generate recommendations without retraining the model.
 
-### Recommendation Workflow
+### 🔄 Recommendation Workflow
 
 ```text
         Movie Dataset
@@ -221,7 +221,7 @@ CineMatch/
 
 ---
 
-## Installation and Setup
+## ⚙️ Installation and Setup
 
 ### 1. Clone the Repository
 
@@ -274,7 +274,7 @@ http://127.0.0.1:5000/
 
 ---
 
-## Future Improvements
+## 🚀 Future Improvements
 
 - [ ] Genre-based movie filtering
 - [ ] Year-based search and filtering
