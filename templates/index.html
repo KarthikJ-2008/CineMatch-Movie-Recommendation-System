@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineMatch | Movie Recommendations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="/"><span class="brand-mark">C</span> CINE<span>MATCH</span></a>
+    <div class="nav-note">DISCOVER YOUR NEXT FAVORITE</div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> YOUR PERSONAL MOVIE GUIDE</div>
+      <h1>Find your next<br><em>favorite movie.</em></h1>
+      <p class="hero-copy">Search a movie you love. We'll find five films with a similar vibe.</p>
+      <form id="search-form" class="search-form">
+        <span class="search-icon">⌕</span>
+        <input id="movie-input" type="text" placeholder="Try “Interstellar” or “The Dark Knight”" autocomplete="off">
+        <button type="submit" id="search-button">Discover <span>→</span></button>
+      </form>
+      <div class="hint">SPELLING MISTAKES ARE OKAY — WE'LL FIND THE CLOSEST TITLE</div>
+      <div id="status" class="status" aria-live="polite"></div>
+    </section>
+
+    <section id="results" class="results hidden">
+      <div id="searched-panel" class="searched-panel"></div>
+      <div class="section-heading">
+        <div><div class="eyebrow">HANDPICKED FOR YOU</div><h2>Because you watched this</h2></div>
+        <span class="result-count">TOP 5 PICKS</span>
+      </div>
+      <div id="recommendations" class="movie-grid"></div>
+    </section>
+
+    <section id="suggestions" class="suggestions hidden"></section>
+  </main>
+  <footer><span class="brand small"><span class="brand-mark">C</span> CINE<span>MATCH</span></span><span>Powered by your movie recommendation model</span></footer>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
