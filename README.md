@@ -59,10 +59,10 @@ Try the deployed application here:
     </tr>
     <tr>
       <td>
-        <img src="https://github.com/user-attachments/assets/4b323d2f-1524-45d3-8fb9-63854ad4f7ce" width="400" alt="CineMatch Home Page">
+        <img src="https://github.com/user-attachments/assets/3fd44e1f-bcb3-4847-b5bd-30272a2bfbaf" width="400" alt="CineMatch Home Page">
       </td>
       <td>
-        <img src="https://github.com/user-attachments/assets/3fd44e1f-bcb3-4847-b5bd-30272a2bfbaf" width="400" alt="CineMatch Example Search">
+        <img src="https://github.com/user-attachments/assets/4b323d2f-1524-45d3-8fb9-63854ad4f7ce" width="400" alt="CineMatch Example Search">
       </td>
     </tr>
   </table>
