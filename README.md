@@ -32,7 +32,6 @@ Discover movies you'll love. Search for a title you enjoy and get five similar r
 - [Model Training and Recommendation Process](#model-training-and-recommendation-process)
 - [Project Structure](#project-structure)
 - [Installation and Setup](#installation-and-setup)
-- [Project Objective](#project-objective)
 - [Future Improvements](#future-improvements)
 - [Support the Project](#support-the-project)
 
@@ -53,7 +52,20 @@ Try the deployed application here:
 > The app is hosted on Render's free tier, so the first load may take a few seconds while the server wakes up.
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/df92b85b-fe52-4f6e-a9ef-9492bc49820e" alt="CineMatch home page" width="800">
+  <table>
+    <tr>
+      <th>Home Page</th>
+      <th>Example Search</th>
+    </tr>
+    <tr>
+      <td>
+        <img src="https://github.com/user-attachments/assets/4b323d2f-1524-45d3-8fb9-63854ad4f7ce" width="400" alt="CineMatch Home Page">
+      </td>
+      <td>
+        <img src="https://github.com/user-attachments/assets/3fd44e1f-bcb3-4847-b5bd-30272a2bfbaf" width="400" alt="CineMatch Example Search">
+      </td>
+    </tr>
+  </table>
 </div>
 ---
 
